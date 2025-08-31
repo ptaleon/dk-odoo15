@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Grupo de seguridad para Serial Moves -->
+    <record id="grupo_cortigua_gt_tax_regimen" model="res.groups">
+        <field name="name">Regimen de proveedores</field>
+    </record>
+</odoo>

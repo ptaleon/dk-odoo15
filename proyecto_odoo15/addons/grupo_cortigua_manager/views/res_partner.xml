@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+
+    <record id="view_partner_form_gt_tax_regimen" model="ir.ui.view">
+      <field name="name">res.partner.form.gt.tax.regimen</field>
+      <field name="model">res.partner</field>
+      <field name="inherit_id" ref="base.view_partner_form"/>
+      <field name="arch" type="xml">
+
+        <!-- Inserta la nueva página justo después de Internal Notes -->
+        <xpath expr="//page[@name='internal_notes']" position="after">
+          <page name="gt_tax_regimen" string="Régimen / Proveedor (GT)">
+            <group>
+              <group>
+                <field name="tipo_proveedor"/>
+                <field name="tipo_alcance_proveedor"/>
+              </group>
+              <group>
+                <!--field name="branch_id"/-->
+                <field name="gt_tax_regimen_id"/>
+              </group>
+            </group>
+          </page>
+        </xpath>
+
+      </field>
+    </record>
+
+  </data>
+</odoo>
